@@ -1,0 +1,6 @@
+@ImdbOracleTest_HostAddress = http://localhost:5257
+
+GET {{ImdbOracleTest_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
